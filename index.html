@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="style.css">
+      <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
 </head>
 <body>
     <img class="image-gradient" src="gradient.png" alt="gradient">
@@ -12,16 +13,16 @@
 
     <div class="container">
         <header>
-            <h1 class="logo">MCODE</h1>
+            <h1 data-aos="fade-down" data-aos-duration="1500" class="logo">MCODE</h1>
 
             <nav>
-                <a href="#">COMPANY</a>
-                <a href="#">FEATURES</a>
-                <a href="#">RESOURCES</a>
-                <a href="#">DOCS</a>
+                <a data-aos="fade-down" data-aos-duration="1500" href="#">COMPANY</a>
+                <a data-aos="fade-down" data-aos-duration="2000" href="#">FEATURES</a>
+                <a data-aos="fade-down" data-aos-duration="2500" href="#">RESOURCES</a>
+                <a data-aos="fade-down" data-aos-duration="3000" href="#">DOCS</a>
             </nav>
 
-            <button class="btn-signing">SIGNING</button>
+            <button data-aos="fade-down" data-aos-duration="1500" class="btn-signing">SIGNING</button>
         </header>
 
 
@@ -53,6 +54,11 @@
     </div>
 
 <script type="module" src="https://unpkg.com/@splinetool/viewer@1.12.98/build/spline-viewer.js"></script>
+
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
 
 </body>
 </html>
